@@ -1,0 +1,36 @@
+# https://www.robotstxt.org/robotstxt.html
+
+# Google Bot
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+
+# Bing Bot
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+
+# Twitter Bot
+User-agent: Twitterbot
+Allow: /
+
+# Facebook Bot
+User-agent: facebookexternalhit
+Allow: /
+
+# Naver Bot (한국 검색엔진)
+User-agent: Yeti
+Allow: /
+Disallow: /admin/
+
+# All other bots
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /auth
+
+# Sitemap location
+Sitemap: https://half-half-hug.lovable.app/sitemap.xml
+
+# Crawl delay for politeness
+Crawl-delay: 1
